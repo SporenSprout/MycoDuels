@@ -1,0 +1,5 @@
+{
+  "name": "MycoDuels",
+  "description": "MycoDuels is a gamified, real-time mushroom identification app that turns mycology into a competitive sport. Users challenge each other in fast-paced duels to identify mushroom species from images, earning XP, climbing leaderboards, and filling their personal 'Mycodex'.",
+  "requestFramePermissions": []
+}
